@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "190000841420",
+    "project_id": "pam-push---bustamante-liliana",
+    "storage_bucket": "pam-push---bustamante-liliana.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190000841420:android:b7a13bbcf030e074b4f869",
+        "android_client_info": {
+          "package_name": "pe.edu.pam.lilian27.pushlab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCE1U413-bU0HrSivDlSNRTE1wfKapDwPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

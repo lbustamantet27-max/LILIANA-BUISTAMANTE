@@ -10,6 +10,9 @@
       "supportsTablet": true
     },
     "android": {
+     
+      "package": "pe.edu.pam.lilian27.pushlab",
+      "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -20,6 +23,14 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    
+    "plugins": ["expo-notifications"],
+    "extra": {
+      "eas": {
+        "projectId": "e9fcb39f-1855-416b-b297-a3a49ba791a6"
+      }
+    },
+    "owner": "lilian_27"
   }
 }
